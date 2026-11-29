@@ -49,7 +49,7 @@ python ablation/plot_ablation.py results/ablations/<sweep>.csv <parameter>
 
 The sweeps run on Test 2 (`data/case03.csv`) and write to `results/ablations/`. Seeds are set by `seeds=` in each `ablation/ablation_*.py`.
 
-## Shallow-water generalization (Appendix F)
+## Shallow-water generalization test (Appendix F)
 
 ```bash
 python generalizability/data_generation.py
