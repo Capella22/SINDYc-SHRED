@@ -1,0 +1,12 @@
+# Core (main_pipeline.py, ablation/, generalizability/)
+numpy
+scipy
+pandas
+scikit-learn
+matplotlib
+torch
+pysindy
+
+# Baselines (baselines/dmd_baseline.py, baselines/edmdc_baseline.py)
+pydmd
+pykoopman==0.2.0
