@@ -1,4 +1,4 @@
-# Core (main_pipeline.py, ablation/, generalizability/)
+# Core
 numpy
 scipy
 pandas
@@ -7,6 +7,6 @@ matplotlib
 torch
 pysindy
 
-# Baselines (baselines/dmd_baseline.py, baselines/edmdc_baseline.py)
+# Baselines
 pydmd
 pykoopman==0.2.0
