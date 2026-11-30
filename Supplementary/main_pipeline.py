@@ -16,6 +16,9 @@ It enters the SINDYc library but NOT the encoder. This enables:
   - Cross-case generalization (train on one disturbance, test on another)
 
 Data: IEEE 39-bus system frequency measurements + 5-D control input.
+
+Usage:
+    python main_pipeline_sindyc.py --case case01 --test-case case02
 """
 
 import json
@@ -295,7 +298,7 @@ class PipelineConfig:
     mag_threshold: float = 0.01
 
     # General
-    seed: int = 42
+    seed: int = 42 #62
     device: str = "auto"
     train_fraction: float = 0.7
     valid_fraction: float = 0.15
